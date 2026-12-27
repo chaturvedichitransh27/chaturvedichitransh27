@@ -1,34 +1,69 @@
+<div align="center">
+
 # Chitransh Chaturvedi
 
-I’m a computer science student focused on **backend engineering, API latency and reliability**. I build with Python, Django and PostgreSQL, and I’m learning how to measure, diagnose and reduce performance bottlenecks. I’m looking for a backend engineering internship.
+**Backend Engineering · API Performance · System Design**
 
-[Sentinel engineering notes](https://sentinel-django-mjaz.onrender.com/#engineering) · [BuildCU](https://buildcu.in/) · [LinkedIn](https://linkedin.com/in/chitransh-chaturvedi-63598935a)
+I build reliable backend systems and enjoy finding out what makes them slow.
 
-## Sentinel · What did the timer miss?
+[Sentinel](https://sentinel-django-mjaz.onrender.com/#engineering) · [BuildCU](https://buildcu.in/) · [LinkedIn](https://linkedin.com/in/chitransh-chaturvedi-63598935a)
 
-I built a monitoring tool for Django apps. Its timer stopped before the SDK sent each record, but the user still had to wait for that network call.
+Open to backend engineering internships.
 
-| Experiment | What I learned |
-| --- | --- |
-| Locust load test with 50 simulated users | Monitoring added an estimated **80 ms per request** after adjusting for the mix of endpoints. |
-| Separate single-threaded benchmark | Reusing a PostgreSQL connection cut average recording overhead from **78.15 ms to 13.77 ms**. |
+</div>
 
-Profiling identified database connection setup as a major contributor (52.51 ms on average in the threaded diagnostic run). Connection reuse reduced measured overhead by **82.4% in the isolated test** — not an 82.4% reduction in production API latency. My next step is testing that approach under concurrent traffic.
+---
 
-I also worked on a staged UUID identity migration to keep existing API credentials and monitoring records compatible. The migration verification preserved 78,961 existing records.
+## Featured work
 
-[Explore the dashboard](https://sentinel-django-mjaz.onrender.com/) · [Read the engineering notes and experiment limits](https://sentinel-django-mjaz.onrender.com/#engineering)
+### Sentinel — API monitoring & performance engineering
 
-## Projects with teammates
+A Django monitoring system that collects request timings, stores them in PostgreSQL and makes latency and errors visible.
 
-### [BuildCU](https://buildcu.in/) · Student collaboration
+| 78.15 ms → 13.77 ms | 78,961 records | 50 simulated users |
+| :---: | :---: | :---: |
+| **82.4%** lower recording overhead in an isolated connection-reuse benchmark | Preserved during application identity migration | Historical Locust load-test scenario |
 
-A teammate and I built a platform where students publish projects and find people by skill. We worked together on authentication, database models, deployment and production fixes. **350+ registered accounts.**
+I profiled the request path and found that opening database connections was a major cost: **52.51 ms** on average in the threaded diagnostic run. I measured connection reuse in a separate single-threaded experiment and worked on a backward-compatible UUID migration.
 
-### [CREO](https://github.com/chaturvedichitransh27/CREO) · Creator marketplace
+The 82.4% result is specific to that isolated benchmark, not a measured production-wide API latency reduction. My next step is validating performance under concurrent traffic.
 
-I worked on the backend APIs and data models. Python ranks creator portfolios against seven weighted criteria, with the score explained by individual matching rules. Gemini helps brands draft briefs. Our team placed in the **top 8 of 800 teams** at ByteXL hacXLerate. [Explore the marketplace](https://creo-0rfd.onrender.com/)
+`Python` · `Django` · `PostgreSQL` · `Locust`
 
-### [VivaBot](https://github.com/chaturvedichitransh27/VivaBot) · Viva practice
+[Engineering case study](https://sentinel-django-mjaz.onrender.com/#engineering) · [Dashboard](https://sentinel-django-mjaz.onrender.com/)
 
-Students can turn a project report into a practice oral exam, review feedback and revisit past answers. [Try a practice session](https://vivabot-yn83.onrender.com/)
+---
+
+### Other projects
+
+| Project | What I built | Explore |
+| :--- | :--- | :--- |
+| **BuildCU** | Co-built a student project and collaboration platform with **350+ registered accounts**. Worked on authentication, database models, deployment and production fixes. | [Live platform](https://buildcu.in/) |
+| **CREO** | Backend APIs and data models for a creator marketplace. Seven weighted portfolio-matching criteria; Gemini assists with drafting briefs. Team placed in the **top 8 of 800 teams** at ByteXL hacXLerate. | [Source](https://github.com/chaturvedichitransh27/CREO) · [Demo](https://creo-0rfd.onrender.com/) |
+| **VivaBot** | Report-based viva practice with AI-generated questions, evaluation and saved results. | [Source](https://github.com/chaturvedichitransh27/VivaBot) · [Demo](https://vivabot-yn83.onrender.com/) |
+| **Order Detector** | Rule-based order risk scoring with explainable signals and optional Gemini summaries. | [Source](https://github.com/chaturvedichitransh27/Order-detector) |
+
+## Engineering toolkit
+
+| Area | Tools & concepts |
+| :--- | :--- |
+| Backend | Python · Django · Django REST Framework · REST APIs |
+| Data | PostgreSQL · Redis · SQL |
+| Performance | Locust · Query profiling · Connection reuse · Caching |
+| Infrastructure | Docker · Celery · Git · System design |
+
+Currently exploring scalable systems and AI engineering, including embeddings, retrieval and evaluation.
+
+## Automated project checks
+
+[![CREO Django checks](https://github.com/chaturvedichitransh27/CREO/actions/workflows/django.yml/badge.svg)](https://github.com/chaturvedichitransh27/CREO/actions/workflows/django.yml)
+[![VivaBot Django checks](https://github.com/chaturvedichitransh27/VivaBot/actions/workflows/django.yml/badge.svg)](https://github.com/chaturvedichitransh27/VivaBot/actions/workflows/django.yml)
+[![Order Detector Django checks](https://github.com/chaturvedichitransh27/Order-detector/actions/workflows/django.yml/badge.svg)](https://github.com/chaturvedichitransh27/Order-detector/actions/workflows/django.yml)
+
+---
+
+<div align="center">
+
+**Measure first. Find the bottleneck. Improve. Verify.**
+
+</div>
