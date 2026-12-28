@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/"><img src="./docs/assets/banner.svg" alt="Chitransh Chaturvedi — Backend Engineering, API Performance, and Scalable Systems. Open to internships." width="100%"></a>
+  <a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/portfolio/"><img src="./docs/assets/banner.svg" alt="Chitransh Chaturvedi — Backend Engineering, API Performance, and Scalable Systems. Open to internships." width="100%"></a>
 </p>
 
 <p align="center">
-<a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge" alt="Visit my portfolio"></a>
+<a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge" alt="Visit my portfolio"></a>
 <a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/assets/Chitransh_Chaturvedi_Resume.pdf"><img src="https://img.shields.io/badge/Download%20R%C3%A9sum%C3%A9-PDF-0D9488?style=for-the-badge" alt="Download résumé PDF"></a>
 <a href="https://linkedin.com/in/chitransh-chaturvedi-63598935a"><img src="https://img.shields.io/badge/LinkedIn-Connect-1678B9?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 </p>
@@ -40,4 +40,4 @@ I profiled the request path and found database connection setup was a major cost
 <a href="https://github.com/chaturvedichitransh27/Order-detector/actions/workflows/django.yml"><img src="https://github.com/chaturvedichitransh27/Order-detector/actions/workflows/django.yml/badge.svg" alt="Order Detector Django checks"></a>
 </p>
 
-<a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/"><img src="./docs/assets/footer-panel.svg" width="100%" alt="Measure first. Find the bottleneck. Improve. Verify. Explore the complete portfolio."></a>
+<a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/portfolio/"><img src="./docs/assets/footer-panel.svg" width="100%" alt="Measure first. Find the bottleneck. Improve. Verify. Explore the complete portfolio."></a>
