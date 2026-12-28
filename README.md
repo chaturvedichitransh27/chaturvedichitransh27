@@ -1,73 +1,43 @@
 <p align="center">
-  <img src="./docs/assets/banner.svg" alt="Chitransh Chaturvedi — backend engineering and API performance" width="100%" />
+  <a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/"><img src="./docs/assets/banner.svg" alt="Chitransh Chaturvedi — Backend Engineering, API Performance, and Scalable Systems. Open to internships." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/chaturvedichitransh27/chaturvedichitransh27/raw/refs/heads/main/docs/assets/Chitransh_Chaturvedi_Resume.pdf"><img alt="Download résumé PDF" src="https://img.shields.io/badge/Download%20R%C3%A9sum%C3%A9-PDF-0D9488?style=for-the-badge"></a>
-  <a href="https://linkedin.com/in/chitransh-chaturvedi-63598935a"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-1678B9?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://sentinel-django-mjaz.onrender.com/#engineering"><img alt="Sentinel engineering case study" src="https://img.shields.io/badge/Sentinel-Case%20study-7C3AED?style=for-the-badge"></a>
+<a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge" alt="Visit my portfolio"></a>
+<a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/assets/Chitransh_Chaturvedi_Resume.pdf"><img src="https://img.shields.io/badge/Download%20R%C3%A9sum%C3%A9-PDF-0D9488?style=for-the-badge" alt="Download résumé PDF"></a>
+<a href="https://linkedin.com/in/chitransh-chaturvedi-63598935a"><img src="https://img.shields.io/badge/LinkedIn-Connect-1678B9?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
 </p>
 
-## About me
-
-I'm a computer science undergraduate at Chandigarh University, focused on making backend systems **faster, more reliable and easier to operate**. I enjoy measuring performance, understanding database behavior and building products people actually use.
-
-- Co-built **BuildCU**, a student platform with **350+ registered users**.
-- Built **Sentinel** to understand API latency and monitoring overhead.
-- Placed in the **top 8 of 800 teams** at ByteXL hacXLerate in Hyderabad with CREO.
-- Currently learning scalable system design and AI engineering: embeddings, retrieval and evaluation.
-
-**Seeking backend / software engineering internships.**
+<img src="./docs/assets/about.svg" width="100%" alt="About me: computer science undergraduate building reliable backend systems. BuildCU reached 350+ registered users; CREO placed in the top 8 of 800 teams at ByteXL hacXLerate in Hyderabad. Sentinel focuses on API latency.">
 
 ## Featured engineering work
 
-### Sentinel · API monitoring and performance
+<a href="https://sentinel-django-mjaz.onrender.com/#engineering"><img src="./docs/assets/sentinel-panel.svg" width="100%" alt="Sentinel — Django request monitoring. Isolated connection-reuse benchmark: 82.4% lower monitoring overhead, from 78.15 ms to 13.77 ms. 78,961 records preserved during migration; 50 simulated users in a historical load test."></a>
 
-| Performance result | Data migration | Load test |
-| :---: | :---: | :---: |
-| **78.15 ms → 13.77 ms** | **78,961 records** | **50 simulated users** |
-| 82.4% lower monitoring overhead in an isolated connection-reuse benchmark | Preserved during backward-compatible UUID migration | Historical Locust scenario |
+I profiled the request path and found database connection setup was a major cost (52.51 ms average in a threaded diagnostic run). The connection-reuse experiment was separate and isolated, so this is **not** a measured production-wide API latency reduction. I am working toward validating the improvement under concurrent traffic.
 
-Sentinel collects request timings, response status codes and errors through a Python SDK and Django REST API, storing records in PostgreSQL. I profiled the request path and found that opening database connections was a major cost (52.51 ms on average in the threaded diagnostic run).
+[Engineering case study](https://sentinel-django-mjaz.onrender.com/#engineering) · [Live dashboard](https://sentinel-django-mjaz.onrender.com/)
 
-The 82.4% reduction is from a separate isolated benchmark, **not** a measured production-wide API latency reduction. I'm working toward validating the improvement under concurrent traffic.
+## Selected projects
 
-[**Read the engineering case study →**](https://sentinel-django-mjaz.onrender.com/#engineering) · [Live dashboard](https://sentinel-django-mjaz.onrender.com/)
+<a href="https://buildcu.in/"><img src="./docs/assets/buildcu-panel.svg" width="100%" alt="BuildCU: live student collaboration platform, co-built with Django and PostgreSQL, 350+ registered users. Authentication, data models, deployment and production debugging."></a>
 
-### Other projects
+<a href="https://github.com/chaturvedichitransh27/CREO"><img src="./docs/assets/creo-panel.svg" width="100%" alt="CREO: creative talent marketplace. Backend APIs, database models, seven weighted matching criteria and Gemini-assisted briefs. Top 8 of 800 teams at ByteXL hacXLerate, Hyderabad."></a>
+<p align="right"><a href="https://creo-0rfd.onrender.com/">Live demo ↗</a> · <a href="https://github.com/chaturvedichitransh27/CREO">Source code ↗</a></p>
 
-| Project | Engineering contribution | Explore |
-| :--- | :--- | :--- |
-| **BuildCU** | Co-built a Django/PostgreSQL student collaboration platform; authentication, database models, deployment and production debugging. 350+ registered users. | [Live platform](https://buildcu.in/) |
-| **CREO** | Backend APIs and database models for a creator marketplace. Seven weighted portfolio-matching criteria; Gemini assists with drafting briefs. Top 8 of 800 teams at ByteXL hacXLerate. | [Source](https://github.com/chaturvedichitransh27/CREO) · [Demo](https://creo-0rfd.onrender.com/) |
-| **VivaBot** | Report-based viva practice; AI-generated questions, evaluation and saved results. | [Source](https://github.com/chaturvedichitransh27/VivaBot) · [Demo](https://vivabot-yn83.onrender.com/) |
-| **Order Detector** | Rule-based order risk scoring with explainable signals and optional Gemini summaries. | [Source](https://github.com/chaturvedichitransh27/Order-detector) |
+<a href="https://github.com/chaturvedichitransh27/VivaBot"><img src="./docs/assets/vivabot-panel.svg" width="100%" alt="VivaBot: AI-generated viva questions, evaluation and saved results from reports."></a>
+<p align="right"><a href="https://vivabot-yn83.onrender.com/">Live demo ↗</a> · <a href="https://github.com/chaturvedichitransh27/VivaBot">Source code ↗</a></p>
 
-## Engineering toolkit
+<a href="https://github.com/chaturvedichitransh27/Order-detector"><img src="./docs/assets/order-panel.svg" width="100%" alt="Order Detector: rule-based risk scoring with explainable signals and optional Gemini summaries."></a>
 
-**Backend**
+## Skills and learning
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-146B4B?style=flat-square&logo=django&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-0F766E?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+<img src="./docs/assets/toolkit-panel.svg" width="100%" alt="Backend: Python, Django, Django REST Framework, PostgreSQL, REST APIs. Performance and infrastructure: Redis, Celery, Docker, Locust, Git. Currently learning embeddings, retrieval, evaluation, and scalable system design.">
 
-**Performance and infrastructure**
+<p align="center">
+<a href="https://github.com/chaturvedichitransh27/CREO/actions/workflows/django.yml"><img src="https://github.com/chaturvedichitransh27/CREO/actions/workflows/django.yml/badge.svg" alt="CREO Django checks"></a>
+<a href="https://github.com/chaturvedichitransh27/VivaBot/actions/workflows/django.yml"><img src="https://github.com/chaturvedichitransh27/VivaBot/actions/workflows/django.yml/badge.svg" alt="VivaBot Django checks"></a>
+<a href="https://github.com/chaturvedichitransh27/Order-detector/actions/workflows/django.yml"><img src="https://github.com/chaturvedichitransh27/Order-detector/actions/workflows/django.yml/badge.svg" alt="Order Detector Django checks"></a>
+</p>
 
-![Redis](https://img.shields.io/badge/Redis-CB3837?style=flat-square&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-478B3D?style=flat-square&logo=celery&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Locust](https://img.shields.io/badge/Locust-587F31?style=flat-square)
-![Git](https://img.shields.io/badge/Git-DD4C35?style=flat-square&logo=git&logoColor=white)
-
-Load testing · Connection reuse · Query profiling · Caching · System design
-
-## Project checks
-
-[![CREO Django checks](https://github.com/chaturvedichitransh27/CREO/actions/workflows/django.yml/badge.svg)](https://github.com/chaturvedichitransh27/CREO/actions/workflows/django.yml)
-[![VivaBot Django checks](https://github.com/chaturvedichitransh27/VivaBot/actions/workflows/django.yml/badge.svg)](https://github.com/chaturvedichitransh27/VivaBot/actions/workflows/django.yml)
-[![Order Detector Django checks](https://github.com/chaturvedichitransh27/Order-detector/actions/workflows/django.yml/badge.svg)](https://github.com/chaturvedichitransh27/Order-detector/actions/workflows/django.yml)
-
----
-
-<p align="center"><strong>Measure first. Find the bottleneck. Improve. Verify.</strong></p>
+<a href="https://chaturvedichitransh27.github.io/chaturvedichitransh27/"><img src="./docs/assets/footer-panel.svg" width="100%" alt="Measure first. Find the bottleneck. Improve. Verify. Explore the complete portfolio."></a>

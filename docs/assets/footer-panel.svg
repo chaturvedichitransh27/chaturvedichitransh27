@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 218" width="1040" height="218" role="img" aria-labelledby="title desc">
+<title id="title">Measure first. Improve. Verify.</title><desc id="desc">Explore my full portfolio and résumé.</desc>
+<defs><linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#123B50"/><stop offset=".64" stop-color="#126C68"/><stop offset="1" stop-color="#117E74"/></linearGradient>
+<clipPath id="clip"><rect width="1040" height="218" rx="22"/></clipPath>
+<pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#D0FCF2" opacity=".10"/></pattern>
+</defs>
+<g clip-path="url(#clip)"><rect width="1040" height="218" fill="#123B50"/><rect width="1040" height="218" fill="url(#bg)"/>
+<rect width="1040" height="218" fill="url(#dots)"/>
+<path d="M710 218 L935 0 H1040 V218Z" fill="#FFFFFF" opacity=".045"/>
+<path d="M860 218 L1040 60 V218Z" fill="#FFFFFF" opacity=".055"/>
+<circle cx="1010" cy="45" r="155" fill="none" stroke="#C1F6E0" stroke-opacity=".14" stroke-width="2"/>
+<circle cx="1010" cy="45" r="110" fill="none" stroke="#C1F6E0" stroke-opacity=".17"/>
+<text x="52" y="72" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#FFFFFF" text-anchor="start">Measure first. Find the bottleneck.</text><text x="52" y="124" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#B9F4D9" text-anchor="start">Improve. Verify.</text><text x="52" y="176" font-family="Arial, sans-serif" font-size="25" font-weight="500" fill="#E3F5EC" text-anchor="start">Explore the full portfolio and download my résumé.</text></g></svg>
