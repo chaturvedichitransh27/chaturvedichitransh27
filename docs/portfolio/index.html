@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chitransh Chaturvedi — Backend & Performance Engineering</title>
+<meta name="description" content="Chitransh Chaturvedi builds practical backend systems, studies API latency, and co-builds real user products. Explore Sentinel, BuildCU, CREO, his hackathon story and résumé.">
+<meta name="theme-color" content="#e8e1fb">
+<meta property="og:title" content="Chitransh Chaturvedi — Backend & Performance Engineering">
+<meta property="og:description" content="Projects, engineering benchmarks and hackathon achievements.">
+<link rel="preload" href="assets/fonts/display.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="assets/fonts/body.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header" id="top">
+ <nav class="nav shell" aria-label="Main navigation">
+  <a class="brand" href="#top"><span class="brand-mark">cc<span>.</span></span><span>Chitransh<br><strong>Chaturvedi</strong></span></a>
+  <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="navlinks" aria-label="Open navigation">Menu <span>☰</span></button>
+  <div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#skills">Skills</a><a href="#connect">Connect</a></div>
+  <a class="button nav-cv" href="assets/resume.pdf" download>Résumé <span aria-hidden="true">↘</span></a>
+ </nav>
+</header>
+<main id="main">
+<section class="hero shell" id="about">
+ <div class="hero-copy">
+  <p class="availability"><span></span> OPEN TO SOFTWARE ENGINEERING INTERNSHIPS</p>
+  <p class="hero-name">Hi, I'm Chitransh Chaturvedi.</p>
+  <h1>I build backends<br>that <em>move faster.</em></h1>
+  <p class="hero-intro">I'm a Computer Science undergraduate at Chandigarh University, focused on API latency, database performance and reliable systems. I build real products, measure what slows them down, and work on making them better.</p>
+  <div class="actions"><a class="button primary" href="#projects">Explore my work <span>↗</span></a><a class="button outline" href="assets/resume.pdf" download>Download résumé <span>↓</span></a></div>
+  <div class="socials"><a href="https://github.com/chaturvedichitransh27" target="_blank" rel="noopener">GitHub ↗</a><a href="https://linkedin.com/in/chitransh-chaturvedi-63598935a" target="_blank" rel="noopener">LinkedIn ↗</a><span>B.Tech CSE · Expected 2029</span></div>
+ </div>
+ <div class="hero-visual">
+  <div class="portrait-matte"><img class="portrait" src="assets/portrait.webp" alt="Chitransh Chaturvedi in a suit" width="1086" height="1448"></div>
+  <div class="portrait-caption"><span class="small-label">MY ENGINEERING FOCUS</span><strong>Measure. Optimize. Verify.</strong></div>
+  <div class="hero-corner" aria-hidden="true"><span>78.15</span><span>→</span><span>13.77</span><small>ms · isolated benchmark</small></div>
+ </div>
+</section>
+<section class="proof shell" aria-label="Selected achievements">
+ <div class="proof-item"><b>350<span>+</span></b><div>Registered users<br><small>BuildCU platform</small></div></div>
+ <div class="proof-item"><b>82.4<span>%</span></b><div>Lower overhead<br><small>Sentinel isolated benchmark</small></div></div>
+ <div class="proof-item"><b>Top 8<span>/800</span></b><div>Hackathon teams<br><small>ByteXL · Hyderabad</small></div></div>
+</section>
+
+<section class="section mission-section" aria-labelledby="mission-title">
+ <div class="shell mission-grid">
+  <div><p class="eyebrow">THE WAY I WORK</p><h2 id="mission-title">Speed is not a guess.<br><span>It's an engineering goal.</span></h2><p>I want to reduce latency in large-scale systems, build software that saves users time, and make architecture decisions based on evidence rather than assumptions.</p></div>
+  <div class="process-grid">
+   <article class="process"><span class="process-icon">⌁</span><h3>Measure</h3><p>Use profiling and load testing to find where time goes.</p></article>
+   <article class="process"><span class="process-icon">↗</span><h3>Optimize</h3><p>Evaluate database connections, caching and asynchronous work.</p></article>
+   <article class="process"><span class="process-icon">✓</span><h3>Verify</h3><p>Compare results, communicate trade-offs and avoid misleading claims.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="section projects-section shell" id="projects">
+ <div class="section-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>Projects with a purpose.</h2></div><p>Built, tested, deployed — and improved through real feedback.</p></div>
+ <article class="feature">
+  <div class="feature-copy"><div class="feature-tag"><span></span> FEATURED ENGINEERING CASE STUDY</div><h3>Sentinel<span>.</span></h3><p class="subtitle">API monitoring and performance engineering</p><p>Sentinel tracks response times, status codes and errors through a Python SDK and Django REST API. It helps developers understand performance instead of guessing.</p>
+   <div class="impact"><div><strong>78,961</strong><small>records preserved in UUID migration</small></div><div><strong>50</strong><small>simulated users in a load test</small></div></div>
+   <div class="tags dark"><span>Python</span><span>Django REST</span><span>PostgreSQL</span><span>Locust</span></div>
+   <div class="actions"><a class="button mint" href="https://sentinel-django-mjaz.onrender.com/#engineering" target="_blank" rel="noopener">Engineering case study ↗</a><button class="button ghost" data-project="sentinel">Technical details <span>+</span></button></div>
+  </div>
+  <div class="benchmark-card">
+   <div class="bench-top"><span>MEASURED EXPERIMENT</span><div class="bench-switch" role="group" aria-label="Benchmark display"><button type="button" data-bench="ms" aria-pressed="true">ms</button><button type="button" data-bench="relative" aria-pressed="false">%</button></div></div>
+   <h4>Connection reuse</h4><p class="bench-big">82.4<span>%</span><small>lower monitoring overhead</small></p>
+   <div class="bar-group"><div class="metric-label"><span>Before</span><strong id="before-value">78.15 ms</strong></div><div class="track"><i class="bar before"></i></div><div class="metric-label"><span>After reuse</span><strong id="after-value">13.77 ms</strong></div><div class="track"><i class="bar after"></i></div></div>
+   <div class="bench-note"><strong>Isolated benchmark.</strong> These measurements describe monitoring overhead in a separate connection-reuse test, not production-wide API latency. Concurrent traffic still needs validation.</div>
+  </div>
+ </article>
+ <div class="projects-top"><h3>More projects</h3><div class="filters" role="group" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All</button><button data-filter="backend" aria-pressed="false">Backend</button><button data-filter="ai" aria-pressed="false">AI-enabled</button></div></div>
+ <div class="project-grid" id="project-grid">
+  <article class="project-card cube" data-category="backend">
+   <div class="project-banner cube-banner"><div><small>BUILDCU / CUBE</small><strong>350<span>+</span></strong><span>registered users</span></div><div class="mini-orbit"><span>Projects</span><span>Skills</span><span>People</span><span>Collaborate</span></div></div>
+   <div class="project-body"><h3>BuildCU</h3><p>Student collaboration platform for discovering projects, reviewing work and finding collaborators. Co-built and deployed it with Django and PostgreSQL.</p><div class="tags"><span>Django</span><span>PostgreSQL</span><span>Deployment</span></div><div class="project-actions"><a href="https://buildcu.in/" target="_blank" rel="noopener">Visit platform ↗</a><button data-project="buildcu">Details +</button></div></div>
+  </article>
+  <article class="project-card creo" data-category="backend ai">
+   <div class="project-banner creo-banner"><div><small>CREO</small><strong>7</strong><span>matching criteria</span></div><div class="criteria-visual" aria-label="Seven criteria used to rank portfolios"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+   <div class="project-body"><h3>CREO</h3><p>Creative talent marketplace matching brand briefs to creator portfolios. Backend APIs and data models, seven weighted ranking criteria, and Gemini-assisted brief generation.</p><div class="tags"><span>Django</span><span>REST</span><span>Gemini</span></div><div class="project-actions"><a href="https://creo-0rfd.onrender.com/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/chaturvedichitransh27/CREO" target="_blank" rel="noopener">Source ↗</a><button data-project="creo">Details +</button></div></div>
+  </article>
+  <article class="project-card viva" data-category="backend ai">
+   <div class="project-banner viva-banner"><div><small>VIVABOT</small><strong>Report<br>to viva.</strong><span>AI-assisted learning</span></div><div class="mini-flow"><span>Upload report</span><i>↓</i><span>Generate questions</span><i>↓</i><span>Evaluate answers</span></div></div>
+   <div class="project-body"><h3>VivaBot</h3><p>AI-powered viva practice built around project reports. Generates questions, evaluates answers and stores feedback and session history for review.</p><div class="tags"><span>DRF</span><span>Gemini</span><span>Document parsing</span></div><div class="project-actions"><a href="https://vivabot-yn83.onrender.com/" target="_blank" rel="noopener">Live demo ↗</a><a href="https://github.com/chaturvedichitransh27/VivaBot" target="_blank" rel="noopener">Source ↗</a><button data-project="viva">Details +</button></div></div>
+  </article>
+  <article class="project-card order" data-category="backend ai">
+   <div class="project-banner order-banner"><div><small>ORDER DETECTOR</small><strong>Risk<br>signals.</strong><span>Explainable scoring</span></div><div class="risk-graphic"><span>Order history</span><span>Amount</span><span>Payment attempts</span><span>Rule-based score</span></div></div>
+   <div class="project-body"><h3>Order Detector</h3><p>Rule-based e-commerce risk scoring with saved, explainable signals. Optional AI summaries support review without making the final decision.</p><div class="tags"><span>Python</span><span>Django REST</span><span>Gemini</span></div><div class="project-actions"><a href="https://github.com/chaturvedichitransh27/Order-detector" target="_blank" rel="noopener">Source ↗</a><button data-project="order">Details +</button></div></div>
+  </article>
+ </div>
+</section>
+
+<section class="section achievement-section" id="achievements">
+ <div class="shell">
+  <div class="section-heading"><div><p class="eyebrow">EXPERIENCE & ACHIEVEMENTS</p><h2>Beyond the code.</h2></div><p>Building is only part of engineering. Communicating an idea and helping people use it matter too.</p></div>
+  <div class="achievement-feature">
+   <figure class="achievement-photo"><button class="photo-button" data-gallery="hackathon" data-photo="0" aria-label="View speaking photo"><img src="assets/speaking.webp" alt="Chitransh presenting on stage at the hackathon" width="1536" height="1024" loading="lazy"><span class="photo-expand">↗</span></button><figcaption>Presenting our idea at the HacXLerate grand finale.</figcaption></figure>
+   <div class="achievement-copy"><div class="achievement-chip">HacXLerate 2026 · ByteXL · Hyderabad</div><h3>Top 8 of<br><span>800 teams.</span></h3><p>Our team, Night Debuggers, reached the grand finale with CREO, a marketplace for finding creative talent. My work combined backend engineering with communicating the product and its technical ideas.</p><p>Pitching and explaining the project in front of an audience strengthened my confidence in presentations, answering questions, and making technical concepts understandable.</p><div class="achievement-meta"><strong>CREO</strong><span>National-level hackathon</span><a href="https://github.com/chaturvedichitransh27/CREO" target="_blank" rel="noopener">Explore project ↗</a></div></div>
+  </div>
+  <div class="photo-gallery" aria-label="HacXLerate photo gallery">
+   <figure><button class="photo-button" data-gallery="hackathon" data-photo="1" aria-label="View team award photo"><img src="assets/team-award.webp" alt="Team with certificates at HacXLerate" width="1280" height="720" loading="lazy"><span class="photo-expand">↗</span></button><figcaption>Team achievement · Grand finale</figcaption></figure>
+   <figure><button class="photo-button" data-gallery="hackathon" data-photo="2" aria-label="View individual award photo"><img src="assets/award.webp" alt="Chitransh with a trophy and certificate" width="720" height="1280" loading="lazy"><span class="photo-expand">↗</span></button><figcaption>HacXLerate recognition</figcaption></figure>
+   <figure><button class="photo-button" data-gallery="hackathon" data-photo="3" aria-label="View stage photo"><img src="assets/stage.webp" alt="Team on the grand finale stage in Hyderabad" width="1280" height="853" loading="lazy"><span class="photo-expand">↗</span></button><figcaption>Presenting as a team · Hyderabad</figcaption></figure>
+  </div>
+  <div class="experience-grid">
+   <article class="experience-card outreach"><div class="experience-label">BUILDING WITH USERS</div><h3>BuildCU campus outreach</h3><p>I went from class to class to introduce BuildCU to students, explain how the platform works, answer their questions and help them get started. Talking directly to users helped me identify confusion, explain the value of the product and improve how I communicate.</p><div class="outreach-gallery" id="cube-gallery"><div class="gallery-slot"><span>BuildCU</span><small>Campus outreach photo gallery</small><p>Photos will be added here.</p></div></div><a href="https://buildcu.in/" target="_blank" rel="noopener">Visit BuildCU ↗</a></article>
+   <article class="experience-card sih"><div class="experience-label">SMART INDIA HACKATHON 2026</div><h3>Selected in the internal round</h3><p>Selected at the college-level internal hackathon for SIH 2026. This experience strengthened my ability to collaborate, explain ideas and solve practical problems under time constraints.</p><div class="sih-fact"><strong>SIH 2026</strong><span>Internal selection · College level</span></div></article>
+  </div>
+ </div>
+</section>
+<section class="section skills-section shell" id="skills">
+ <div class="section-heading"><div><p class="eyebrow">WHAT I BRING</p><h2>Technical depth. Clear communication.</h2></div><p>My work combines backend development with the ability to present, explain and collaborate.</p></div>
+ <div class="skill-grid">
+  <article class="skill-card backend"><span class="skill-symbol">⌘</span><h3>Backend engineering</h3><p>RESTful APIs, database models, authentication, server-side data processing.</p><div class="tags"><span>Python</span><span>Django</span><span>Django REST Framework</span><span>PostgreSQL</span><span>SQL</span><span>SQLite</span></div></article>
+  <article class="skill-card infra"><span class="skill-symbol">▥</span><h3>Performance & infrastructure</h3><p>Load testing, profiling, caching, connection reuse and background processing.</p><div class="tags"><span>Locust</span><span>Redis</span><span>Celery</span><span>Docker</span><span>Kubernetes</span><span>Linux</span><span>Git</span></div></article>
+  <article class="skill-card frontend"><span class="skill-symbol">◫</span><h3>Web & AI integration</h3><p>Building usable full-stack applications and integrating AI services into backend workflows.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Google Gemini API</span><span>REST integration</span></div></article>
+  <article class="skill-card communication"><span class="skill-symbol">↗</span><h3>Communication & teamwork</h3><p>Project presentations, verbal communication, user onboarding and explaining technical concepts. Experience collaborating with teammates and answering real user doubts.</p><div class="tags"><span>Public speaking</span><span>Product demos</span><span>Team collaboration</span><span>User support</span></div></article>
+ </div>
+ <aside class="learning"><div><h3>Currently exploring</h3><p>Scalable system design and AI engineering, including embeddings, retrieval, evaluation and more reliable AI applications.</p></div><div class="tags"><span>System design</span><span>Embeddings</span><span>Vector search</span><span>LLM evaluation</span></div></aside>
+</section>
+<section class="connect" id="connect"><div class="shell connect-inner"><div><p class="eyebrow">LET'S CONNECT</p><h2>Let's build something<br>worth making faster.</h2><p>I'm open to backend engineering and software development internships. I'd like to contribute to teams working on reliable, useful products.</p></div><div class="connect-actions"><a class="button mint" href="https://linkedin.com/in/chitransh-chaturvedi-63598935a" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="button ghost" href="https://github.com/chaturvedichitransh27" target="_blank" rel="noopener">Explore my GitHub ↗</a><a class="button ghost" href="assets/resume.pdf" download>Download my résumé ↓</a></div></div></section>
+</main>
+<footer class="footer shell"><strong>Chitransh Chaturvedi</strong><span>Computer Science · Backend Engineering</span><a href="#top">Back to top ↑</a></footer>
+<dialog id="project-dialog" class="dialog" aria-labelledby="detail-title"><div class="dialog-content"><button class="dialog-close" aria-label="Close project details">×</button><p class="eyebrow" id="detail-label"></p><h2 id="detail-title"></h2><p id="detail-overview"></p><h3>Engineering contributions</h3><ul id="detail-bullets"></ul><div id="detail-links" class="actions"></div></div></dialog>
+<dialog id="photo-dialog" class="lightbox" aria-label="Photo gallery"><div class="lightbox-wrap"><button class="dialog-close" aria-label="Close photo gallery">×</button><button class="gallery-prev" aria-label="Previous photo">‹</button><img id="lightbox-image" alt="" src="assets/speaking.webp"><button class="gallery-next" aria-label="Next photo">›</button><p id="lightbox-caption"></p><div id="lightbox-dots" class="gallery-dots"></div></div></dialog>
+</body>
+</html>
