@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Chitransh Chaturvedi — backend engineering, API performance and systems design. Projects, engineering benchmarks and résumé.">
+<title>Chitransh Chaturvedi — Backend Engineering</title>
+<style>
+:root{color-scheme:light;--ink:#112a3c;--muted:#536877;--teal:#086e67;--light:#edf7f3;--line:#dce8e4;--white:#fff;--deep:#102c3b;--mint:#9be8cf;--amber:#f8c77e;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;scroll-behavior:smooth}
+*{box-sizing:border-box}body{margin:0;background:#f8fbfa;color:var(--ink);line-height:1.65}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible{outline:3px solid #d9a54d;outline-offset:4px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.2;letter-spacing:-.035em}nav{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 30px;font-weight:650}nav .brand{font-size:18px;letter-spacing:-.04em}nav div{display:flex;align-items:center;gap:25px;font-size:14px}header{background:#fff;border-bottom:1px solid var(--line)}.button{display:inline-flex;justify-content:center;align-items:center;gap:8px;border-radius:8px;padding:11px 17px;font-size:14px;font-weight:750;border:1px solid transparent;line-height:1.25;transition:background .15s}.button:hover{text-decoration:none;filter:brightness(.96)}.button-primary{background:#b4f5d8;color:#0c403b}.button-outline{border-color:#89c2b5;color:#e0f8f0}.button-nav{background:var(--teal);color:white;padding:10px 14px}.hero{overflow:hidden;background:radial-gradient(ellipse at 90% 0%,#176d63 0,transparent 55%),linear-gradient(125deg,#132d43,#0c544e);color:#f3fffa;position:relative}.hero::after{content:"";pointer-events:none;position:absolute;inset:0;background:repeating-linear-gradient(125deg,transparent 0,transparent 80px,#ffffff04 81px,#ffffff04 82px);z-index:0}.hero-inner{max-width:1120px;margin:auto;padding:76px 30px 64px;display:grid;grid-template-columns:250px minmax(0,1fr);align-items:center;gap:65px;position:relative;z-index:1}.portrait{width:190px;height:190px;display:block;margin:auto;border-radius:50%;object-fit:cover;border:5px solid #91d5bd;box-shadow:0 16px 60px #041f294d;background:#0c4549}.identity{text-align:center}.identity h2{font-size:23px;margin:20px 0 7px}.identity p{font-size:15px;color:#c3e5df}.identity .socials{margin-top:20px;display:flex;justify-content:center;gap:16px;font-size:14px;font-weight:700}.avail{display:inline-flex;align-items:center;gap:8px;color:#b2f5d6;font-size:13px;font-weight:650;margin-bottom:16px}.dot{height:9px;width:9px;border-radius:50%;background:#a8f4bd;box-shadow:0 0 0 4px #94edb322}.hero h1{font-size:clamp(34px,5vw,58px);max-width:670px;margin-bottom:20px;letter-spacing:-.05em}.hero h1 span{color:#a4efd3}.hero .lead{font-size:17px;color:#d1eee7;max-width:670px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}.hero-meta{margin-top:32px;padding-top:23px;border-top:1px solid #92ccbf55;display:grid;grid-template-columns:1fr 1fr;gap:20px}.hero-meta h3{font-size:15px;color:#b4f5d8;letter-spacing:0;margin-bottom:5px}.hero-meta p{font-size:14px;color:#d7ebe6}.main{max-width:1120px;margin:auto;padding:55px 30px}.section-head{display:flex;gap:16px;justify-content:space-between;align-items:baseline;margin-bottom:24px}.section-head h2{font-size:31px}.section-head a{font-size:14px;font-weight:700;color:var(--teal)}.sentinel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:0 8px 22px #10332e09;display:grid;grid-template-columns:1fr .84fr;gap:27px}.label{color:var(--teal);font-size:13px;font-weight:750;margin-bottom:10px}.sentinel h3{font-size:31px;margin-bottom:12px}.sentinel p{color:var(--muted);font-size:15px}.sentinel .textlink{display:inline-block;color:var(--teal);font-weight:750;font-size:14px;margin-top:18px}.benchmark{background:linear-gradient(144deg,#17374a,#0b6358);color:#f5fffd;border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:center}.benchmark .big{font-size:42px;line-height:1.04;font-weight:800;color:#a6f1cf;letter-spacing:-.06em;margin:7px 0}.benchmark p{color:#d5ede6;font-size:13px}.benchmark .bars{display:grid;gap:10px;margin:18px 0}.bar-row{display:grid;grid-template-columns:50px 1fr 62px;align-items:center;gap:9px;font-size:12px;font-weight:700}.bar-bg{height:10px;border-radius:5px;background:#ffffff20;overflow:hidden}.bar{height:100%;border-radius:5px}.before{width:100%;background:#f4c579}.after{width:17.62%;background:#9ff0c9}.details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:21px}.detail{border-left:3px solid #91d9bc;padding-left:11px}.detail strong{display:block;font-size:20px;letter-spacing:-.035em}.detail small{color:#b9dbd3;font-size:12px}.benchmark .caption{margin-top:14px;font-size:12px;color:#b4dbd0}.projects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}.project{background:#fff;border:1px solid var(--line);border-radius:12px;padding:21px;display:flex;flex-direction:column;min-height:232px;border-top:4px solid var(--accent)}.project .type{font-size:12px;font-weight:750;color:var(--muted);margin-bottom:8px}.project h3{font-size:22px;margin-bottom:10px}.project p{color:var(--muted);font-size:14px;flex:1}.project .links{display:flex;flex-wrap:wrap;gap:16px;margin-top:17px;font-weight:750;font-size:13px;color:var(--teal)}.skills-section{margin-top:55px}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skillcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}.skillcard h3{font-size:17px;margin-bottom:12px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{font-size:13px;font-weight:650;color:var(--ink);border-radius:6px;padding:5px 9px;background:var(--chip,#e8f3ee)}.footer{border-top:1px solid var(--line);text-align:center;background:#fff;padding:29px;font-size:14px;color:var(--muted)}.footer a{color:var(--teal);font-weight:700}
+@media(max-width:800px){nav{padding:15px 20px}nav div{gap:13px}nav .brand{font-size:16px}.hero-inner{grid-template-columns:1fr;gap:27px;text-align:left;padding:42px 24px}.identity{display:grid;grid-template-columns:94px 1fr;text-align:left;gap:4px 15px;align-items:center}.portrait{width:94px;height:94px;grid-row:1/4;border-width:3px}.identity h2{align-self:end;margin:0;font-size:20px}.identity p{align-self:baseline}.identity .socials{justify-content:flex-start;margin-top:0}.hero-meta{grid-template-columns:1fr 1fr}.main{padding:37px 24px}.sentinel{grid-template-columns:1fr}.projects,.skills{grid-template-columns:1fr 1fr}.hero h1{font-size:40px}}@media(max-width:520px){nav div a:not(.button-nav){display:none}nav .button-nav{font-size:12px}.projects,.skills{grid-template-columns:1fr}.hero-meta{grid-template-columns:1fr}.hero h1{font-size:35px}.sentinel{padding:20px}.section-head h2{font-size:26px}.benchmark{padding:17px}.hero-actions .button{flex:1;white-space:nowrap}.project{min-height:0}}@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Main navigation"><a class="brand" href="#about">Chitransh Chaturvedi</a><div><a href="#about">About</a><a href="#work">Projects</a><a href="#skills">Skills</a><a class="button button-nav" href="assets/Chitransh_Chaturvedi_Resume.pdf" download>Résumé ↓</a></div></nav>
+</header>
+<section class="hero" id="about">
+  <div class="hero-inner">
+    <aside class="identity">
+      <img class="portrait" src="https://avatars.githubusercontent.com/u/305550742?v=4&amp;s=400" alt="Chitransh Chaturvedi's GitHub profile photo" width="190" height="190">
+      <h2>Chitransh Chaturvedi</h2>
+      <p>Computer Science undergraduate</p>
+      <div class="socials"><a href="https://github.com/chaturvedichitransh27">GitHub ↗</a><a href="https://linkedin.com/in/chitransh-chaturvedi-63598935a">LinkedIn ↗</a></div>
+    </aside>
+    <div>
+      <p class="avail"><span class="dot" aria-hidden="true"></span>Open to backend engineering internships</p>
+      <h1>Building backends that are <span>faster and more reliable.</span></h1>
+      <p class="lead">I build software with Python, Django and PostgreSQL. My work focuses on understanding API latency, fixing bottlenecks and shipping products that people actually use.</p>
+      <div class="hero-actions"><a class="button button-primary" href="assets/Chitransh_Chaturvedi_Resume.pdf" download>↓ Download résumé</a><a class="button button-outline" href="#work">Explore my work →</a></div>
+      <div class="hero-meta">
+        <div><h3>Engineering interests</h3><p>API performance · Scalable systems · Database optimization · AI engineering</p></div>
+        <div><h3>Education</h3><p>B.Tech in Computer Science and Engineering<br>Chandigarh University · Expected 2029</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<main class="main">
+  <section id="work">
+    <div class="section-head"><h2>Selected projects</h2><a href="https://github.com/chaturvedichitransh27?tab=repositories">All repositories ↗</a></div>
+    <article class="sentinel">
+      <div>
+        <p class="label">Performance engineering · Python / Django / PostgreSQL</p>
+        <h3>Sentinel</h3>
+        <p>A request monitoring system that tracks response times, status codes and errors. I used profiling and load testing to understand where monitoring delays came from, and measured the impact of reusing database connections.</p>
+        <a class="textlink" href="https://sentinel-django-mjaz.onrender.com/#engineering">Engineering case study →</a>
+      </div>
+      <div class="benchmark">
+        <p>Monitoring overhead · connection-reuse benchmark</p>
+        <strong class="big">82.4% lower</strong>
+        <div class="bars" aria-label="Before 78.15 milliseconds, after 13.77 milliseconds">
+          <div class="bar-row"><span>Before</span><div class="bar-bg"><div class="bar before"></div></div><span>78.15 ms</span></div>
+          <div class="bar-row"><span>After</span><div class="bar-bg"><div class="bar after"></div></div><span>13.77 ms</span></div>
+        </div>
+        <div class="details"><div class="detail"><strong>78,961</strong><small>records preserved in migration</small></div><div class="detail"><strong>50</strong><small>simulated users in load test</small></div></div>
+        <p class="caption">Isolated benchmark, not a production-wide API latency reduction.</p>
+      </div>
+    </article>
+    <div class="projects">
+      <article class="project" style="--accent:#159a83"><p class="type">Live platform · Django / PostgreSQL</p><h3>BuildCU</h3><p>Co-built a student project and collaboration platform with <strong>350+ registered users</strong>. Worked on authentication, data models, deployment and production debugging.</p><div class="links"><a href="https://buildcu.in/">Live site ↗</a></div></article>
+      <article class="project" style="--accent:#7667c7"><p class="type">Hackathon · Marketplace</p><h3>CREO</h3><p>Backend APIs for a creator marketplace, with seven criteria for portfolio ranking and Gemini-assisted project briefs. <strong>Top 8 of 800 teams</strong> at ByteXL hacXLerate.</p><div class="links"><a href="https://creo-0rfd.onrender.com/">Demo ↗</a><a href="https://github.com/chaturvedichitransh27/CREO">Source ↗</a></div></article>
+      <article class="project" style="--accent:#d6a04d"><p class="type">Applied AI · Viva practice</p><h3>VivaBot</h3><p>AI-assisted viva practice with report-based question generation, answer evaluation and saved results.</p><div class="links"><a href="https://vivabot-yn83.onrender.com/">Demo ↗</a><a href="https://github.com/chaturvedichitransh27/VivaBot">Source ↗</a></div></article>
+    </div>
+  </section>
+  <section class="skills-section" id="skills">
+    <div class="section-head"><h2>Engineering toolkit</h2></div>
+    <div class="skills">
+      <div class="skillcard"><h3>Backend & data</h3><div class="tags"><span class="tag" style="--chip:#dceafd">Python</span><span class="tag" style="--chip:#d8eee2">Django</span><span class="tag">DRF</span><span class="tag" style="--chip:#e0e7fb">PostgreSQL</span><span class="tag">REST APIs</span></div></div>
+      <div class="skillcard"><h3>Performance & infrastructure</h3><div class="tags"><span class="tag" style="--chip:#fbe2e0">Redis</span><span class="tag" style="--chip:#d8eee2">Celery</span><span class="tag" style="--chip:#dceafd">Docker</span><span class="tag" style="--chip:#f7ebd7">Locust</span><span class="tag">Caching</span><span class="tag">Load testing</span></div></div>
+      <div class="skillcard"><h3>Currently learning</h3><div class="tags"><span class="tag" style="--chip:#eae5f8">Embeddings</span><span class="tag" style="--chip:#eae5f8">Retrieval</span><span class="tag" style="--chip:#eae5f8">Evaluation</span><span class="tag">Scalable system design</span></div></div>
+    </div>
+  </section>
+</main>
+<footer class="footer">Open to backend and software engineering internships · <a href="https://linkedin.com/in/chitransh-chaturvedi-63598935a">Connect on LinkedIn</a></footer>
+</body>
+</html>
